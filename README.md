@@ -14,7 +14,7 @@
 
 Native Rust mod for [Sunrise](https://playsunrise.net) (`94256510`): keeps a Totem of Undying ready in your offhand without accidental swaps.
 
-### ⚡ Features
+### Features
 
 - **Quick equip** — Shift + left-click a Totem of Undying in an open inventory screen to swap it straight into the offhand slot (`45`).
 - **Offhand lock** — While a totem is in the offhand, mouse clicks that would replace it are cancelled. Shift + left-click still quick-moves it back into your inventory.
@@ -23,7 +23,7 @@ Native Rust mod for [Sunrise](https://playsunrise.net) (`94256510`): keeps a Tot
   <img src="./page/fast-totem.png" alt="Fast Totem screenshot" width="720">
 </p>
 
-### 🔧 Build & run
+### Build & run
 
 ```sh
 cargo sunrise-mod check
